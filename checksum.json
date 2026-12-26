@@ -3,19 +3,19 @@
   "files": {
     "compressedhosts": {
       "path": "lists/compressedhosts",
-      "sha256": "245148c9ba5c263eaa76792adfd5ad05f51502d262bdba84d29b59c25f7a896b",
-      "size": 2289260
+      "sha256": "7d04443fda8fc72e7f15909a38b671f10a7ee3b78264fcbabd0f0539b7c63c0e",
+      "size": 2289300
     },
     "hosts": {
       "path": "lists/hosts",
-      "sha256": "690819830e3d911006bae1aa73d0d892ca6fc0e2b0ca2edad2d7f7b17efa63b6",
-      "size": 3113506
+      "sha256": "11397cd4bdd132265c392c0e8050d569e19fcf8ec15dc61ee4d0c3d833878bc7",
+      "size": 3113562
     },
     "sqlite": {
       "path": "sqlite/blockedurls.sqlite3",
-      "sha256": "08c802e8aa47adb27c9c15a7b43138ec77b08e62d7fc80b9019c8c76fd6ea0a4",
+      "sha256": "ef89cd48352a1afeaf33ea2bc1427de27d1b5460568a322734d248917c3a8846",
       "size": 7561216,
-      "version": "5.8"
+      "version": "5.9"
     }
   }
 }
